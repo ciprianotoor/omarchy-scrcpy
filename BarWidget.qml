@@ -238,11 +238,19 @@ BarWidget {
   property string pendingSuccessKey: ""
   property string pendingFailureKey: ""
 
-  WidgetButton {
+  BarIconButton {
     id: button
     anchors.fill: parent
     bar: root.bar
-    text: "ADB"
+    text: ""
+    iconComponent: Component {
+      Image {
+        source: "file:///usr/share/icons/hicolor/256x256/apps/scrcpy.png"
+        sourceSize: Qt.size(256, 256)
+        fillMode: Image.PreserveAspectFit
+        smooth: true
+      }
+    }
     tooltipText: strings.t("tooltip")
     onPressed: function(mouseButton) {
       if (mouseButton === Qt.LeftButton) {
