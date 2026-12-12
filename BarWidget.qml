@@ -243,6 +243,7 @@ BarWidget {
     anchors.fill: parent
     bar: root.bar
     text: ""
+    labelText: "scrcpy"
     iconComponent: Component {
       Image {
         source: "file:///usr/share/icons/hicolor/256x256/apps/scrcpy.png"
