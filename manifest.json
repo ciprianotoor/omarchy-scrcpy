@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cipriano.scrcpy",
+  "name": "Android Control",
+  "version": "1.0.0",
+  "author": "Cipriano",
+  "license": "MIT",
+  "description": "Conecta Android con ADB y controla la pantalla con scrcpy",
+  "kinds": ["bar-widget"],
+  "activation": "on-demand",
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Android Control",
+    "description": "Gestiona dispositivos ADB y abre scrcpy",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
